@@ -1,0 +1,5 @@
+MOUNT
+DELETE	time
+DELETE	happy
+DELETE	blala
+UMOUNT

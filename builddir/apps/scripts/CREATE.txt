@@ -1,0 +1,5 @@
+MOUNT
+CREATE	happy
+CREATE	time
+CREATE	blala
+UMOUNT

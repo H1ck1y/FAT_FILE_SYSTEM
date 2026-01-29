@@ -1,0 +1,11 @@
+MOUNT
+CREATE	happy
+CREATE	happy
+CREATE	
+CREATE	this_is_too_long_filename
+DELETE	time
+DELETE	
+DELETE	this_is_too_long_filename
+DELETE	happy
+DELETE	blala
+UMOUNT

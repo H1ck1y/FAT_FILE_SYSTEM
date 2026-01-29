@@ -1,0 +1,32 @@
+[
+  {
+    "directory": "/mnt/hgfs/share/ecs150/projects/p3-2-fat150-920885648-920580396/builddir",
+    "command": "cc -Ilibfs/libfs.a.p -Ilibfs -I../libfs -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -g -fPIC -MD -MQ libfs/libfs.a.p/fs.c.o -MF libfs/libfs.a.p/fs.c.o.d -o libfs/libfs.a.p/fs.c.o -c ../libfs/fs.c",
+    "file": "../libfs/fs.c",
+    "output": "libfs/libfs.a.p/fs.c.o"
+  },
+  {
+    "directory": "/mnt/hgfs/share/ecs150/projects/p3-2-fat150-920885648-920580396/builddir",
+    "command": "cc -Ilibfs/libfs.a.p -Ilibfs -I../libfs -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -g -fPIC -MD -MQ libfs/libfs.a.p/disk.c.o -MF libfs/libfs.a.p/disk.c.o.d -o libfs/libfs.a.p/disk.c.o -c ../libfs/disk.c",
+    "file": "../libfs/disk.c",
+    "output": "libfs/libfs.a.p/disk.c.o"
+  },
+  {
+    "directory": "/mnt/hgfs/share/ecs150/projects/p3-2-fat150-920885648-920580396/builddir",
+    "command": "cc -Iapps/test_fs.x.p -Iapps -I../apps -Ilibfs -I../libfs -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -g -MD -MQ apps/test_fs.x.p/test_fs.c.o -MF apps/test_fs.x.p/test_fs.c.o.d -o apps/test_fs.x.p/test_fs.c.o -c ../apps/test_fs.c",
+    "file": "../apps/test_fs.c",
+    "output": "apps/test_fs.x.p/test_fs.c.o"
+  },
+  {
+    "directory": "/mnt/hgfs/share/ecs150/projects/p3-2-fat150-920885648-920580396/builddir",
+    "command": "cc -Iapps/simple_reader.x.p -Iapps -I../apps -Ilibfs -I../libfs -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -g -MD -MQ apps/simple_reader.x.p/simple_reader.c.o -MF apps/simple_reader.x.p/simple_reader.c.o.d -o apps/simple_reader.x.p/simple_reader.c.o -c ../apps/simple_reader.c",
+    "file": "../apps/simple_reader.c",
+    "output": "apps/simple_reader.x.p/simple_reader.c.o"
+  },
+  {
+    "directory": "/mnt/hgfs/share/ecs150/projects/p3-2-fat150-920885648-920580396/builddir",
+    "command": "cc -Iapps/simple_writer.x.p -Iapps -I../apps -Ilibfs -I../libfs -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -g -MD -MQ apps/simple_writer.x.p/simple_writer.c.o -MF apps/simple_writer.x.p/simple_writer.c.o.d -o apps/simple_writer.x.p/simple_writer.c.o -c ../apps/simple_writer.c",
+    "file": "../apps/simple_writer.c",
+    "output": "apps/simple_writer.x.p/simple_writer.c.o"
+  }
+]

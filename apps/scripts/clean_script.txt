@@ -1,0 +1,4 @@
+MOUNT
+CREATE	happy.txt
+LS
+UMOUNT
